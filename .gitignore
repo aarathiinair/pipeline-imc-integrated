@@ -1,0 +1,4 @@
+*.pyc
+.env
+email_msg_files/
+*.log
